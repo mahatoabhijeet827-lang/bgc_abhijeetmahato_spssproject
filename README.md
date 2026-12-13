@@ -15,7 +15,7 @@ Educational institutions often identify struggling students only after final exa
 ## Repository Structure
 
 ```text
-bgc_anunoyroy_spssproject/
+bgc_abhijeetmahato_spssproject/
 ├── data/
 │   ├── students.xlsx                              # Student demographics & target label (610 rows)
 │   ├── sem1_scores.csv                            # Semester 1 attendance, marks & assignments (600 rows)
