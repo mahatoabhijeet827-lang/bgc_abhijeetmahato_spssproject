@@ -80,7 +80,7 @@ Three chained **Derive** nodes create domain-specific features:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/samaeldiaz/bgc_anunoyroy_spssproject.git
+   git clone https://github.com/mahatoabhijeet827-lang/bgc_abhijeetmahato_spssproject.git
    ```
 2. Open **IBM SPSS Modeler** and load `stream/EduShield_Stream.str`.
 3. Update the file paths in the 4 **Source Nodes** (`students.xlsx`, `sem1_scores.csv`, `sem2_scores.csv`, `lms_activities.txt`) to point to your local `data/` folder.
